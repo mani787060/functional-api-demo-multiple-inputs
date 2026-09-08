@@ -23,7 +23,7 @@ The main objectives of this project are:
 
 ---
 
-## 🧠 What Is a Multiple-Input Model?
+## What Is a Multiple-Input Model?
 
 A multiple-input model accepts **more than one input**.
 
@@ -60,7 +60,7 @@ This type of architecture is useful when a prediction depends on different types
 
 ---
 
-## 🔀 Why Use Multiple Inputs?
+## Why Use Multiple Inputs?
 
 Real-world machine learning problems often contain different types of information.
 
@@ -76,7 +76,7 @@ A Functional API model can process these inputs separately and combine their lea
 
 ---
 
-## ⚙️ Project Workflow
+## Project Workflow
 
 The notebook demonstrates the following general workflow:
 
@@ -93,7 +93,7 @@ The notebook demonstrates the following general workflow:
 
 ---
 
-## 🏗️ Model Architecture
+## Model Architecture
 
 The model follows a multi-branch architecture:
 
@@ -113,7 +113,7 @@ The important idea is that each input can have its own processing path before th
 
 ---
 
-## 🆚 Single Input vs Multiple Inputs
+## Single Input vs Multiple Inputs
 
 | Feature                   | Single-Input Model  | Multiple-Input Model |
 | ------------------------- | ------------------- | -------------------- |
@@ -126,7 +126,7 @@ The important idea is that each input can have its own processing path before th
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * **Python**
 * **TensorFlow**
@@ -136,7 +136,7 @@ The important idea is that each input can have its own processing path before th
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 functional-api-demo-multiple-inputs/
@@ -147,7 +147,7 @@ functional-api-demo-multiple-inputs/
 
 ---
 
-## 💡 Key Learning Outcomes
+## Key Learning Outcomes
 
 Through this project, I learned:
 
@@ -161,19 +161,19 @@ Through this project, I learned:
 
 ---
 
-## 🌍 Real-World Applications
+## Real-World Applications
 
 Multiple-input neural networks can be useful in applications such as:
 
-* 🏥 Healthcare prediction using different patient data sources.
-* 🛒 Recommendation systems combining user and product information.
-* 🖼️ Multimodal learning combining images and numerical/text data.
-* 💳 Financial prediction using different categories of financial information.
-* 📊 Business prediction using multiple feature groups.
+*  Healthcare prediction using different patient data sources.
+*  Recommendation systems combining user and product information.
+*  Multimodal learning combining images and numerical/text data.
+*  Financial prediction using different categories of financial information.
+*  Business prediction using multiple feature groups.
 
 ---
 
-## 🚀 Possible Future Improvements
+## Possible Future Improvements
 
 This experiment can be extended by:
 
@@ -187,7 +187,7 @@ This experiment can be extended by:
 
 ---
 
-## 📌 Project Purpose
+## Project Purpose
 
 This notebook is part of my **Deep Learning learning journey**, focusing on understanding how complex neural-network architectures can be created using the Keras Functional API.
 
@@ -195,7 +195,7 @@ The main goal is to move beyond simple sequential models and understand how mult
 
 ---
 
-## ⭐ Final Takeaway
+## Final Takeaway
 
 The **Keras Functional API** provides the flexibility required to build multi-input neural networks. By processing different inputs through separate branches and combining their representations, we can design models capable of handling more complex real-world problems.
 
